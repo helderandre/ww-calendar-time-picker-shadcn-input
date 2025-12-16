@@ -1,0 +1,17 @@
+{
+  "name": "calendario-shadcn-input",
+  "version": "1.0.0",
+  "description": "WeWeb Calendar Component",
+  "main": "ww-config.js",
+  "scripts": {
+    "serve": "weweb serve",
+    "build": "weweb build"
+  },
+  "keywords": ["weweb", "calendar", "component"],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@weweb/cli": "latest"
+  },
+  "dependencies": {}
+}
