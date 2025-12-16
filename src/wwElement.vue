@@ -829,6 +829,7 @@ export default {
           name: 'date-select',
           event: {
             date: day.date.toISOString(),
+            selectedDateTime: selectedDateTime.value,
             dayNumber: day.dayNumber,
             isCurrentMonth: day.isCurrentMonth,
           },

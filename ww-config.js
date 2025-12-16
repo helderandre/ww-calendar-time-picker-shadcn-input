@@ -15,6 +15,7 @@ export default {
       label: { en: 'On date select', pt: 'Ao selecionar data' },
       event: {
         date: '',
+        selectedDateTime: '',
         dayNumber: 0,
         isCurrentMonth: true,
       },
